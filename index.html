@@ -1,0 +1,356 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#2563eb">
+  <title>TaskFlow — Student Workspace</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- PUBLIC LANDING PAGE -->
+  <main id="landingPage" class="landing-page">
+    <header class="landing-header">
+      <a class="landing-brand" href="#" data-show-landing><span class="brand-icon">T</span> TaskFlow<span class="brand-dot">.</span></a>
+      <nav class="landing-nav" aria-label="Main navigation">
+        <a href="#features">Features</a>
+        <a href="#how-it-works">How it works</a>
+      </nav>
+      <div class="landing-actions">
+        <button class="landing-login" type="button" data-open-auth="loginView">Log in</button>
+        <button class="primary-btn" type="button" data-open-auth="signupView">Get started <span>→</span></button>
+      </div>
+    </header>
+
+    <section class="landing-hero">
+      <div class="landing-hero-copy">
+        <span class="landing-kicker"><span class="kicker-dot"></span> YOUR STUDENT PRODUCTIVITY WORKSPACE</span>
+        <h1>Make every study day <span>count.</span></h1>
+        <p>Bring assignments, deadlines, study plans and academic progress together in one clear workspace. Spend less time organizing and more time achieving.</p>
+        <div class="landing-hero-actions">
+          <button class="primary-btn landing-cta" type="button" data-open-auth="signupView">Get started for free <span>→</span></button>
+          <button class="landing-secondary" type="button" data-open-auth="loginView">I already have an account</button>
+        </div>
+        <div class="landing-proof"><span>✓</span> Organize assignments <span>✓</span> Stay ahead of deadlines <span>✓</span> Track your progress</div>
+      </div>
+      <div class="landing-preview" aria-label="TaskFlow dashboard preview">
+        <div class="preview-window">
+          <div class="preview-top"><span class="preview-dots">● ● ●</span><span>taskflow / workspace</span><span class="preview-avatar">S</span></div>
+          <div class="preview-body">
+            <div class="preview-sidebar"><b><i>T</i> TaskFlow</b><span class="preview-active">▦ Overview</span><span>▤ Assignments</span><span>▦ Calendar</span><span>◷ Study planner</span></div>
+            <div class="preview-main">
+              <small>YOUR PERSONAL WORKSPACE</small><h3>Good morning, Student!</h3><p>Here's your progress at a glance.</p>
+              <div class="preview-stats"><div><small>Total tasks</small><strong>12</strong></div><div><small>Completed</small><strong>08</strong></div><div><small>Pending</small><strong>04</strong></div></div>
+              <div class="preview-progress"><div><b>Weekly progress</b><strong>68%</strong></div><span><i></i></span></div>
+              <div class="preview-task"><b>Upcoming assignments</b><div><i></i><span>Database project<small>Due tomorrow</small></span><em>In progress</em></div><div><i></i><span>Java practical<small>Due Friday</small></span><em class="preview-pending">Pending</em></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="preview-float"><b>✓</b><span><strong>Stay on track</strong><small>Your tasks, under control</small></span></div>
+      </div>
+    </section>
+
+    <section class="landing-features" id="features">
+      <div class="landing-section-heading"><span class="eyebrow">EVERYTHING IN ONE PLACE</span><h2>A smarter way to manage student life.</h2><p>Simple tools to help you stay organized, focused and in control of your workload.</p></div>
+      <div class="landing-feature-grid">
+        <article class="landing-feature"><span class="feature-symbol">▤</span><h3>Assignment management</h3><p>Create, organize, prioritize and track every assignment from one place.</p></article>
+        <article class="landing-feature"><span class="feature-symbol">▦</span><h3>Deadline calendar</h3><p>See what's due and plan your work before deadlines arrive.</p></article>
+        <article class="landing-feature"><span class="feature-symbol">◷</span><h3>Study planner</h3><p>Build a practical study routine with sessions and daily checklists.</p></article>
+        <article class="landing-feature"><span class="feature-symbol">↗</span><h3>Progress analytics</h3><p>Understand your productivity and celebrate completed work.</p></article>
+      </div>
+    </section>
+
+    <section class="landing-how" id="how-it-works">
+      <div><span class="eyebrow">GET STARTED IN MINUTES</span><h2>Your academic workspace, ready in three steps.</h2><p>Create your account, add your assignments and follow your progress as you work.</p><button class="primary-btn" type="button" data-open-auth="signupView">Create your free account <span>→</span></button></div>
+      <div class="landing-steps"><article><b>01</b><div><h3>Create your account</h3><p>Sign up with your name, email and password.</p></div></article><article><b>02</b><div><h3>Set up your workspace</h3><p>Add subjects, assignments and study sessions.</p></div></article><article><b>03</b><div><h3>Make progress every day</h3><p>Track deadlines and see what you've achieved.</p></div></article></div>
+    </section>
+    <section class="landing-bottom-cta"><span class="eyebrow">READY WHEN YOU ARE</span><h2>Take control of your academic goals.</h2><p>Start building a more organized study routine with TaskFlow.</p><button class="primary-btn" type="button" data-open-auth="signupView">Get started with TaskFlow <span>→</span></button></section>
+    <footer class="landing-footer"><a class="landing-brand" href="#" data-show-landing><span class="brand-icon">T</span> TaskFlow<span class="brand-dot">.</span></a><span>© 2026 TaskFlow. Student Assignment Management System.</span></footer>
+  </main>
+
+  <!-- AUTHENTICATION -->
+  <main id="authScreen" class="auth-screen hidden">
+    <a class="auth-brand" href="#">
+      <span class="brand-icon">T</span> TaskFlow<span class="brand-dot">.</span>
+    </a>
+
+    <div class="auth-layout">
+      <section class="auth-visual">
+        <span class="visual-label">STUDENT PRODUCTIVITY WORKSPACE</span>
+        <h1>Stay focused.<br><span>Get things done.</span></h1>
+        <p>One organized space for your assignments, deadlines and academic progress.</p>
+        <div class="visual-points">
+          <div>✓ Manage every assignment</div>
+          <div>✓ Never miss a deadline</div>
+          <div>✓ Track your progress</div>
+        </div>
+        <div class="visual-decoration decoration-one"></div>
+        <div class="visual-decoration decoration-two"></div>
+        <small class="visual-footer">PLAN BETTER. STUDY SMARTER.</small>
+      </section>
+
+      <section class="auth-form-area">
+        <form id="loginView" class="auth-form active">
+          <span class="form-eyebrow">WELCOME BACK</span>
+          <h2 id="loginHeading">Sign in to TaskFlow</h2>
+          <p class="form-subtitle">Enter your account details to continue.</p>
+          <div class="field">
+            <label for="loginEmail">Email address</label>
+            <input id="loginEmail" type="email" placeholder="you@example.com" required>
+          </div>
+          <div class="field">
+            <div class="label-row">
+              <label for="loginPassword">Password</label>
+              <button class="text-link" type="button" data-view="forgotView">Forgot password?</button>
+            </div>
+            <div class="password-wrap">
+              <input id="loginPassword" type="password" placeholder="Enter your password" required>
+              <button class="password-toggle" type="button" data-target="loginPassword">Show</button>
+            </div>
+          </div>
+          <label class="remember-option"><input id="rememberMe" type="checkbox"> Remember my email</label>
+          <button class="auth-submit" type="submit">Sign in <span>→</span></button>
+          <p class="auth-switch">Don't have an account? <button type="button" data-view="signupView">Create account</button></p>
+        </form>
+
+        <form id="signupView" class="auth-form">
+          <span class="form-eyebrow">GET STARTED</span>
+          <h2>Create your account</h2>
+          <p class="form-subtitle">Set up your personal student workspace.</p>
+          <div class="field"><label for="signupName">Full name</label><input id="signupName" type="text" placeholder="Your full name" required minlength="2"></div>
+          <div class="field"><label for="signupEmail">Email address</label><input id="signupEmail" type="email" placeholder="you@example.com" required></div>
+          <div class="field"><label for="signupPassword">Password</label><div class="password-wrap"><input id="signupPassword" type="password" minlength="8" placeholder="At least 8 characters" required><button class="password-toggle" type="button" data-target="signupPassword">Show</button></div></div>
+          <div class="field"><label for="confirmPassword">Confirm password</label><input id="confirmPassword" type="password" placeholder="Repeat your password" required></div>
+          <button class="auth-submit" type="submit">Create account <span>→</span></button>
+          <p class="auth-switch">Already registered? <button type="button" data-view="loginView">Sign in</button></p>
+        </form>
+
+        <form id="verifyView" class="auth-form">
+          <div class="verification-icon">✉</div>
+          <span class="form-eyebrow">EMAIL VERIFICATION</span>
+          <h2>Verify your email</h2>
+          <p id="verificationDescription" class="form-subtitle">Enter the demo verification code.</p>
+          <div class="field"><label for="verificationCode">Verification code</label><input id="verificationCode" inputmode="numeric" maxlength="6" placeholder="123456" required></div>
+          <button class="auth-submit" type="submit">Verify account <span>→</span></button>
+          <p class="auth-switch"><button type="button" data-view="signupView">Back to signup</button></p>
+        </form>
+
+        <form id="forgotView" class="auth-form">
+          <span class="form-eyebrow">ACCOUNT RECOVERY</span>
+          <h2>Forgot password?</h2>
+          <p class="form-subtitle">Enter your registered email address.</p>
+          <div class="field"><label for="forgotEmail">Email address</label><input id="forgotEmail" type="email" placeholder="you@example.com" required></div>
+          <button class="auth-submit" type="submit">Continue <span>→</span></button>
+          <p class="auth-switch"><button type="button" data-view="loginView">Back to sign in</button></p>
+        </form>
+
+        <form id="resetView" class="auth-form">
+          <span class="form-eyebrow">RESET PASSWORD</span>
+          <h2>Create a new password</h2>
+          <p class="form-subtitle">Enter the demo reset code and your new password.</p>
+          <div class="field"><label for="resetCode">Reset code</label><input id="resetCode" inputmode="numeric" maxlength="6" placeholder="123456" required></div>
+          <div class="field"><label for="newPassword">New password</label><input id="newPassword" type="password" minlength="8" required></div>
+          <div class="field"><label for="newPasswordConfirm">Confirm new password</label><input id="newPasswordConfirm" type="password" required></div>
+          <button class="auth-submit" type="submit">Update password <span>→</span></button>
+        </form>
+
+        <div id="authMessage" class="message-box" role="status" aria-live="polite"></div>
+      </section>
+    </div>
+    <p class="auth-copyright">© 2026 TaskFlow. Student Assignment Management System.</p>
+  </main>
+
+  <!-- MAIN APPLICATION -->
+  <div id="appScreen" class="app-container hidden">
+    <aside class="sidebar">
+      <a class="sidebar-brand" href="#"><span class="brand-icon">T</span> TaskFlow<span class="brand-dot">.</span></a>
+      <p class="workspace-label">WORKSPACE</p>
+      <nav class="sidebar-nav">
+        <button class="nav-link active" data-page="overview"><span>▦</span> Overview</button>
+        <button class="nav-link" data-page="assignments"><span>▤</span> Assignments <b id="sidebarPending" class="nav-count">0</b></button>
+        <button class="nav-link" data-page="calendar"><span>▦</span> Calendar</button>
+        <button class="nav-link" data-page="planner"><span>◷</span> Study planner</button>
+        <button class="nav-link" data-page="subjects"><span>▣</span> Subjects</button>
+        <button class="nav-link" data-page="analytics"><span>↗</span> Analytics</button>
+        <button class="nav-link" data-page="notifications"><span>♧</span> Notifications <b id="notificationCount" class="nav-count">0</b></button>
+      </nav>
+      <div class="sidebar-divider"></div>
+      <p class="workspace-label">ACCOUNT</p>
+      <nav class="sidebar-nav">
+        <button class="nav-link" data-page="profile"><span>◎</span> My profile</button>
+      </nav>
+      <div class="sidebar-spacer"></div>
+      <div class="cloud-card"><div class="cloud-card-icon">✦</div><h4>Your workspace</h4><p>Keep your academic tasks organized in one place.</p><span>PERSONAL WORKSPACE</span></div>
+      <div class="sidebar-user">
+        <div class="user-avatar" id="sidebarAvatar">S</div>
+        <div class="user-details"><strong id="sidebarName">Student</strong><small id="sidebarEmail">student@example.com</small></div>
+        <button class="user-menu" id="logoutBtn" title="Logout">↪</button>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div class="mobile-brand"><span class="brand-icon">T</span> TaskFlow</div>
+        <div class="breadcrumb">Workspace <span>/</span> <strong id="breadcrumbTitle">Overview</strong></div>
+        <div class="topbar-right"><span id="currentDate"></span><button id="topAvatar" class="top-avatar" data-page="profile">S</button></div>
+      </header>
+
+      <div class="page-content">
+        <!-- REDESIGNED OVERVIEW -->
+        <section class="app-page active" id="overviewPage">
+          <div class="overview-welcome">
+            <div class="welcome-content">
+              <span class="welcome-label">YOUR ACADEMIC COMMAND CENTER</span>
+              <h1>Welcome back, <span id="welcomeName">Student</span>!</h1>
+              <p>Your goals are waiting. Let's make today productive.</p>
+              <button class="primary-btn" id="overviewAddBtn">＋ Create new assignment</button>
+            </div>
+            <div class="welcome-decoration" aria-hidden="true">
+              <div class="welcome-orbit orbit-one"></div>
+              <div class="welcome-orbit orbit-two"></div>
+              <div class="welcome-decoration-icon">✦</div>
+              <span>PLAN · FOCUS · ACHIEVE</span>
+            </div>
+          </div>
+
+          <div class="overview-section-heading">
+            <div><span class="eyebrow">AT A GLANCE</span><h2>Your workload</h2></div>
+            <span class="overview-date-label">Live workspace overview</span>
+          </div>
+
+          <div class="stats-grid overview-stats">
+            <article class="stat-card stat-total"><div class="stat-top">Total assignments <span class="stat-icon blue-icon">▤</span></div><h2 id="totalCount">0</h2><p>All your academic tasks</p><span class="stat-accent"></span></article>
+            <article class="stat-card stat-pending"><div class="stat-top">Pending tasks <span class="stat-icon orange-icon">◷</span></div><h2 id="pendingCount">0</h2><p>Waiting for completion</p><span class="stat-accent"></span></article>
+            <article class="stat-card stat-completed"><div class="stat-top">Completed <span class="stat-icon green-icon">✓</span></div><h2 id="completedCount">0</h2><p>Successfully completed</p><span class="stat-accent"></span></article>
+            <article class="stat-card stat-overdue"><div class="stat-top">Overdue <span class="stat-icon red-icon">!</span></div><h2 id="overdueCount">0</h2><p>Past their deadline</p><span class="stat-accent"></span></article>
+          </div>
+
+          <div class="overview-main-grid">
+            <div class="overview-primary-column">
+              <article class="progress-card overview-progress-card">
+                <div class="progress-heading"><div><span class="eyebrow">YOUR PERFORMANCE</span><h3>Assignment progress</h3><p>Every completed task brings you closer to your goals.</p></div><strong id="progressPercentage">0%</strong></div>
+                <div class="progress-track"><div id="progressFill" class="progress-fill"></div></div>
+                <div class="progress-bottom"><span id="progressText">Start by creating your first assignment.</span><span id="progressNumbers">0 of 0 completed</span></div>
+              </article>
+
+              <article class="content-card overview-recent-card">
+                <div class="content-heading"><div><span class="eyebrow">YOUR WORKSPACE</span><h2>Recent assignments</h2><p>Keep track of what you've been working on.</p></div><button class="secondary-btn" data-page="assignments">View all →</button></div>
+                <div id="recentAssignments"></div>
+                <div id="recentEmpty" class="empty-state"><div class="empty-icon">▤</div><h3>No assignments yet</h3><p>Create your first assignment to get started.</p><button class="primary-btn" id="firstAssignmentBtn">＋ Add assignment</button></div>
+              </article>
+            </div>
+
+            <div class="overview-secondary-column">
+              <article class="content-card overview-deadline-card"><div class="content-heading"><div><span class="eyebrow">STAY AHEAD</span><h2>Upcoming deadlines</h2><p>What's coming up next.</p></div><span class="deadline-heading-icon">◷</span></div><div id="upcomingDeadlines"></div></article>
+              <article class="overview-tip-card"><span class="tip-icon">✦</span><span class="tip-eyebrow">A LITTLE REMINDER</span><h3>Small progress is still progress.</h3><p>Break your academic workload into manageable tasks and stay consistent. One focused step at a time.</p><div class="tip-bottom-line"><span></span><span></span><span></span></div></article>
+            </div>
+          </div>
+        </section>
+
+        <!-- ASSIGNMENTS -->
+        <section class="app-page" id="assignmentsPage">
+          <div class="page-heading"><div><span class="eyebrow">ACADEMIC MANAGEMENT</span><h1>My assignments</h1><p>Organize and manage all your academic tasks.</p></div><button class="primary-btn" id="addAssignmentBtn">＋ New assignment</button></div>
+          <div class="content-card">
+            <div class="toolbar"><div class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Search assignments..."></div>
+              <select id="filterSelect"><option value="all">All assignments</option><option value="pending">Pending</option><option value="in-progress">In progress</option><option value="completed">Completed</option><option value="overdue">Overdue</option></select>
+              <select id="sortSelect"><option value="deadline">Nearest deadline</option><option value="newest">Newest first</option><option value="oldest">Oldest first</option><option value="priority">Highest priority</option></select>
+            </div>
+            <div class="table-header"><span>ASSIGNMENT</span><span>PRIORITY</span><span>DEADLINE</span><span>STATUS</span><span>ACTIONS</span></div>
+            <div id="assignmentList"></div>
+            <div id="assignmentEmpty" class="empty-state"><div class="empty-icon">▤</div><h3>No assignments found</h3><p>Try changing your filters or add a new assignment.</p></div>
+          </div>
+        </section>
+
+        <!-- CALENDAR -->
+        <section class="app-page" id="calendarPage">
+          <div class="page-heading"><div><span class="eyebrow">PLAN YOUR MONTH</span><h1>Calendar</h1><p>See your assignment deadlines at a glance.</p></div><button class="primary-btn" id="calendarAddBtn">＋ New assignment</button></div>
+          <div class="content-card">
+            <div class="calendar-toolbar"><button class="secondary-btn" id="prevMonth">←</button><h2 id="calendarMonth"></h2><button class="secondary-btn" id="nextMonth">→</button><button class="secondary-btn" id="todayMonth">Today</button></div>
+            <div class="calendar-grid" id="calendarGrid"></div>
+            <div class="calendar-legend"><span><i class="dot blue-dot"></i> Pending</span><span><i class="dot purple-dot"></i> In progress</span><span><i class="dot green-dot"></i> Completed</span></div>
+          </div>
+          <div class="content-card selected-date-card"><div class="content-heading"><div><h2 id="selectedDateTitle">Selected date</h2><p>Assignments due on this date.</p></div></div><div id="selectedDateTasks"></div></div>
+        </section>
+
+        <!-- STUDY PLANNER -->
+        <section class="app-page" id="plannerPage">
+          <div class="page-heading"><div><span class="eyebrow">BUILD A ROUTINE</span><h1>Study planner</h1><p>Plan focused study sessions and daily tasks.</p></div></div>
+          <div class="content-card">
+            <div class="content-heading"><div><h2>Add a study session</h2><p>Schedule your next focused session.</p></div></div>
+            <form id="plannerForm" class="inline-form">
+              <div class="field"><label for="studyTitle">Study topic</label><input id="studyTitle" required maxlength="100" placeholder="e.g. Revise Java OOP"></div>
+              <div class="field"><label for="studyDate">Date</label><input id="studyDate" type="date" required></div>
+              <div class="field"><label for="studyDuration">Duration (minutes)</label><input id="studyDuration" type="number" min="5" max="600" value="60" required></div>
+              <button class="primary-btn" type="submit">＋ Add session</button>
+            </form>
+          </div>
+          <div class="content-card section-gap"><div class="content-heading"><div><h2>Your study sessions</h2><p>Mark sessions as complete when finished.</p></div></div><div id="studySessions"></div></div>
+          <div class="content-card section-gap"><div class="content-heading"><div><h2>Daily checklist</h2><p>Small steps make a productive day.</p></div></div><form id="checklistForm" class="inline-form"><div class="field"><label for="checklistText">New checklist item</label><input id="checklistText" required maxlength="120" placeholder="What do you need to do today?"></div><button class="primary-btn" type="submit">Add task</button></form><div id="dailyChecklist" class="checklist"></div></div>
+        </section>
+
+        <!-- SUBJECTS -->
+        <section class="app-page" id="subjectsPage">
+          <div class="page-heading"><div><span class="eyebrow">ORGANIZE YOUR COURSEWORK</span><h1>Subjects</h1><p>Manage your subjects and see related assignments.</p></div></div>
+          <div class="content-card"><form id="subjectForm" class="inline-form"><div class="field"><label for="subjectName">Subject name</label><input id="subjectName" required maxlength="60" placeholder="e.g. Database Management"></div><button class="primary-btn" type="submit">＋ Add subject</button></form><div id="subjectList" class="subject-grid"></div></div>
+        </section>
+
+        <!-- ANALYTICS -->
+        <section class="app-page" id="analyticsPage">
+          <div class="page-heading"><div><span class="eyebrow">MEASURE YOUR PROGRESS</span><h1>Analytics</h1><p>Understand your academic productivity.</p></div></div>
+          <div class="stats-grid">
+            <article class="stat-card"><div class="stat-top">Completion rate</div><h2 id="analyticsRate">0%</h2><p>Assignments completed</p></article>
+            <article class="stat-card"><div class="stat-top">Active subjects</div><h2 id="analyticsSubjects">0</h2><p>Subjects in your workspace</p></article>
+            <article class="stat-card"><div class="stat-top">Study sessions</div><h2 id="analyticsSessions">0</h2><p>Sessions completed</p></article>
+            <article class="stat-card"><div class="stat-top">Study minutes</div><h2 id="analyticsMinutes">0</h2><p>Time spent studying</p></article>
+          </div>
+          <div class="content-card"><div class="content-heading"><div><h2>Assignment status</h2><p>Distribution of your current tasks.</p></div></div><div id="analyticsBars" class="analytics-bars"></div></div>
+        </section>
+
+        <!-- NOTIFICATIONS -->
+        <section class="app-page" id="notificationsPage">
+          <div class="page-heading"><div><span class="eyebrow">STAY ON TRACK</span><h1>Notifications</h1><p>Deadline reminders and task updates.</p></div><button class="secondary-btn" id="clearNotifications">Clear all</button></div>
+          <div class="content-card"><div id="notificationList"></div><div id="notificationEmpty" class="empty-state"><div class="empty-icon">✓</div><h3>You're all caught up</h3><p>No reminders right now.</p></div></div>
+        </section>
+
+        <!-- PROFILE -->
+        <section class="app-page" id="profilePage">
+          <div class="page-heading"><div><span class="eyebrow">ACCOUNT SETTINGS</span><h1>My profile</h1><p>Manage your personal account information.</p></div></div>
+          <div class="content-card profile-card">
+            <div class="profile-header"><div class="profile-avatar" id="profileAvatar">S</div><div><h2 id="profileDisplayName">Student</h2><p id="profileDisplayEmail">student@example.com</p></div></div>
+            <form id="profileForm"><div class="field"><label for="profileName">Full name</label><input id="profileName" required minlength="2"></div><div class="field"><label for="profileEmail">Email address</label><input id="profileEmail" type="email" disabled></div><button class="primary-btn" type="submit">Save changes</button></form>
+            <div class="profile-danger"><h3>Account</h3><p>Sign out of your TaskFlow workspace.</p><button class="danger-btn" id="profileLogoutBtn">Logout</button></div>
+          </div>
+        </section>
+
+        <footer class="footer"><span>© 2026 TaskFlow. All rights reserved.</span><span>Student Assignment Management System</span></footer>
+      </div>
+    </main>
+  </div>
+
+  <!-- ASSIGNMENT MODAL -->
+  <div class="modal-overlay" id="assignmentModal">
+    <div class="modal">
+      <div class="modal-heading"><div><span class="eyebrow">WORKSPACE / ASSIGNMENTS</span><h2 id="modalTitle">Create assignment</h2><p>Add details to organize your academic work.</p></div><button class="close-btn" id="closeModalBtn" type="button">×</button></div>
+      <form id="assignmentForm">
+        <div class="field"><label for="assignmentTitle">Assignment title *</label><input id="assignmentTitle" maxlength="100" required placeholder="e.g. Database Management System"></div>
+        <div class="field"><label for="assignmentSubject">Subject *</label><input id="assignmentSubject" maxlength="60" list="subjectOptions" required placeholder="e.g. Computer Science"><datalist id="subjectOptions"></datalist></div>
+        <div class="form-row">
+          <div class="field"><label for="assignmentDeadline">Due date *</label><input id="assignmentDeadline" type="date" required></div>
+          <div class="field"><label for="assignmentPriority">Priority</label><select id="assignmentPriority"><option>Low</option><option selected>Medium</option><option>High</option></select></div>
+        </div>
+        <div class="field"><label for="assignmentStatus">Status</label><select id="assignmentStatus"><option value="pending">Pending</option><option value="in-progress">In progress</option><option value="completed">Completed</option></select></div>
+        <div class="field"><label for="assignmentDescription">Description (optional)</label><textarea id="assignmentDescription" rows="3" maxlength="500" placeholder="Write a short description..."></textarea></div>
+        <div class="modal-actions"><button type="button" class="secondary-btn" id="cancelModalBtn">Cancel</button><button type="submit" class="primary-btn" id="saveAssignmentBtn">Create assignment</button></div>
+      </form>
+    </div>
+  </div>
+
+  <div id="toastContainer" class="toast-container" aria-live="polite"></div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
